@@ -1,1 +1,1 @@
-"i am learning git reset" 
+"new line added" 
