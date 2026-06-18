@@ -1,1 +1,1 @@
-"this is my second change in stash to readme file" 
+"i am learning git reset" 
