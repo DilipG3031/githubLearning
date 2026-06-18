@@ -1,1 +1,1 @@
-"learning mixed reset" 
+"i am learning git reset" 
